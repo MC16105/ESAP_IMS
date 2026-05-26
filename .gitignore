@@ -1,0 +1,39 @@
+# ========================================
+# FRONT (HTML/CSS/JS)
+# ========================================
+Front/node_modules/       # si usas Node para herramientas
+Front/dist/               # si generas builds
+Front/*.log               # logs locales
+Front/.env                # variables locales
+Front/.DS_Store           # macOS
+Front/Thumbs.db           # Windows
+
+# ========================================
+# BACK (Spring Boot + Java)
+# ========================================
+Back/target/              # compilados de Maven/Gradle
+Back/*.class              # clases compiladas
+Back/*.log                # logs locales
+Back/.env                 # configuración local
+Back/.idea/               # configuración de IDEs (IntelliJ)
+Back/.vscode/             # configuración VSCode
+Back/*.iml                # archivos del proyecto de IDE
+Back/*.jar                # jars locales
+Back/*.war                # wars locales
+
+# ========================================
+# DB (PostgreSQL u otros)
+# ========================================
+DB/*.db                   # bases locales
+DB/*.sqlite
+DB/*.backup               # backups
+DB/*.log                  # logs de base de datos
+
+# ========================================
+# GENERALES
+# ========================================
+*.swp                     # archivos temporales de vim
+*.tmp                     # archivos temporales
+*.log                     # logs generales
+.DS_Store                 # macOS
+Thumbs.db                 # Windows
